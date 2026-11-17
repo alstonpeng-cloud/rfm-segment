@@ -1,0 +1,33 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / demo output
+.pytest_cache/
+.coverage
+htmlcov/
+examples/output/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.gh_token
+
+# OS
+.DS_Store
+Thumbs.db
